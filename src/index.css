@@ -274,6 +274,44 @@ ul {
   margin-top: 112px;
 }
 
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.tab {
+  padding: 6px 16px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--muted);
+  font: inherit;
+  font-size: 0.875rem;
+  cursor: pointer;
+}
+
+.tab:hover {
+  color: var(--text);
+}
+
+.tab[aria-pressed='true'] {
+  border-color: var(--accent);
+  color: var(--text);
+}
+
+.tagline {
+  max-width: 48ch;
+  margin-bottom: 16px;
+  font-size: 1.25rem;
+  font-weight: 300;
+}
+
+.game-about {
+  margin-top: 16px;
+}
+
 .gallery {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
