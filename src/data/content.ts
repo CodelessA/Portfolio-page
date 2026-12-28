@@ -21,17 +21,24 @@ export interface Game {
   tagline?: string
   description: string
   about?: string
+  tech?: string
   details: { label: string; value: string }[]
   image: string
   video?: string
   gallery: ShotGroup[]
 }
 
-const slugger = (file: string, alt: string): Shot => ({
-  src: `/media/slugger/${file}.webp`,
-  thumb: `/media/slugger/${file}-thumb.webp`,
-  alt,
-})
+// A screenshot in public/media/<game>/ with its small `-thumb` version
+const shot =
+  (game: string) =>
+  (file: string, alt: string): Shot => ({
+    src: `/media/${game}/${file}.webp`,
+    thumb: `/media/${game}/${file}-thumb.webp`,
+    alt,
+  })
+
+const slugger = shot('slugger')
+const terminal = shot('terminal')
 
 export const profile = {
   name: 'August A.',
@@ -123,24 +130,28 @@ export const games: Game[] = [
     ],
   },
   {
-    title: 'Game Title',
+    title: 'Terminal',
     status: 'In development',
-    genre: 'Placeholder genre',
+    genre: 'Narrative exploration',
+    tagline:
+      'Terminal is a narrative exploration game with deduction puzzles, set in an abandoned, snowbound world where machines keep carrying out orders that stopped making sense long ago.',
     description:
-      'Placeholder: what the game is about, what the player does and what makes it different. Three sentences are enough.',
+      'You play a mechanic flown in to repair yet another robot on behalf of an AI system. The job ends in an attack, and he starts to see that something is very wrong: there are no people anywhere.',
+    about:
+      'This is not a shooter. Combat is rare, ammunition is scarce, and your real tools are a laptop, observation and connecting the clues. The game does not hand you all the answers.',
+    tech: 'Tech: Unity 6 (URP), a "doomer / lo-fi 3D" look: low-poly, heavy fog, sodium street lamps and a custom full-screen shader (posterization, dithering, film grain). Work in progress.',
     details: [
-      { label: 'Engine', value: 'Unity, C#' },
-      { label: 'My role', value: 'Placeholder' },
-      { label: 'Platform', value: 'Placeholder' },
+      { label: 'Engine', value: 'Unity 6 (URP)' },
+      { label: 'Genre', value: 'Narrative exploration' },
+      { label: 'Art style', value: 'Doomer / lo-fi 3D' },
     ],
-    image: '/media/game1-cover.webp',
+    image: '/media/terminal/menu.webp',
     video: '',
     gallery: [
       {
         shots: [
-          { src: '/media/game1-shot1.webp', alt: 'Character standing in a night-time courtyard' },
-          { src: '/media/game1-shot2.webp', alt: 'Retro terminal listing enemy types' },
-          { src: '/media/game1-shot3.webp', alt: 'Model of a run-down station building' },
+          terminal('station', 'A snowbound railway station with a locomotive under a street lamp'),
+          terminal('robot', 'A broken robot slumped against a lamp post in the snow'),
         ],
       },
     ],

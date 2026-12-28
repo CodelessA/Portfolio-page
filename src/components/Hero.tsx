@@ -3,7 +3,7 @@ import Media from './Media'
 
 export default function Hero() {
   return (
-    <section className="hero" data-stop>
+    <section className="hero">
       <div className="hero-media">
         <Media image={hero.image} video={hero.video} alt="" eager />
       </div>

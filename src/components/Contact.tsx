@@ -2,7 +2,7 @@ import { profile } from '../data/content'
 
 export default function Contact() {
   return (
-    <section id="contact" className="section section-screen" data-stop>
+    <section id="contact" className="section">
       <div className="container split">
         <div>
           <h2>Contact</h2>

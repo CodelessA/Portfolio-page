@@ -7,11 +7,9 @@ import About from './components/About'
 import Contact from './components/Contact'
 import Lightbox from './components/Lightbox'
 import { profile, type Shot } from './data/content'
-import useSectionGlide from './useSectionGlide'
 
 export default function App() {
   const [shot, setShot] = useState<Shot | null>(null)
-  useSectionGlide()
 
   return (
     <div id="top">

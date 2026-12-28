@@ -166,13 +166,19 @@ ul {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(to top, var(--bg) 2%, rgb(13 14 16 / 0.55) 45%, rgb(13 14 16 / 0.35)),
-    linear-gradient(to right, rgb(13 14 16 / 0.6), transparent 70%);
+    linear-gradient(to top, var(--bg), rgb(13 14 16 / 0.35) 28%, transparent 60%),
+    linear-gradient(to left, rgb(13 14 16 / 0.5), transparent 60%),
+    linear-gradient(to bottom, rgb(13 14 16 / 0.45), transparent 20%);
   pointer-events: none;
 }
 
 .hero-content {
   position: relative;
+  text-shadow: 0 1px 24px rgb(0 0 0 / 0.6);
+}
+
+.hero-content .button {
+  text-shadow: none;
 }
 
 .lead {
@@ -267,7 +273,7 @@ ul {
 }
 
 .game + .game {
-  padding-top: 112px;
+  margin-top: 112px;
 }
 
 .tabs {
@@ -310,7 +316,8 @@ ul {
 
 .gallery {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
   gap: 12px;
   margin-top: 12px;
 }
@@ -476,32 +483,16 @@ ul {
   cursor: pointer;
 }
 
-/* Large screens: the short sections take a full screen each */
+/* Large screens: the hero text sits on the right, clear of the character in the picture */
 
 @media (min-width: 801px) {
-  html {
-    scroll-padding-top: 0;
+  .hero-content {
+    /* share of the container, not of the window (which a plain % would use here) */
+    padding-left: calc(min(1200px, 100vw - 48px) * 0.48);
   }
 
-  #games {
-    padding-bottom: 80px;
-  }
-
-  .section-screen {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    min-height: 100svh;
-    padding: 96px 0 48px;
-  }
-
-  /* Leaves room for the footer, so the last section ends with the page */
-  #contact {
-    min-height: calc(100svh - 90px);
-  }
-
-  .footer {
-    margin-top: 0;
+  .hero h1 {
+    font-size: clamp(2.5rem, 5.8vw, 5.25rem);
   }
 }
 
@@ -532,7 +523,7 @@ ul {
   }
 
   .game + .game {
-    padding-top: 80px;
+    margin-top: 80px;
   }
 
   .game-info,
