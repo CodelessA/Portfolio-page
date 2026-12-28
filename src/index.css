@@ -237,10 +237,6 @@ ul {
   padding: 112px 0 0;
 }
 
-.section-intro {
-  margin: -24px 0 40px;
-}
-
 .frame {
   position: relative;
   display: block;
@@ -271,7 +267,7 @@ ul {
 }
 
 .game + .game {
-  margin-top: 112px;
+  padding-top: 112px;
 }
 
 .tabs {
@@ -344,12 +340,6 @@ ul {
 
 .details dd {
   text-align: right;
-}
-
-.art-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 12px;
 }
 
 .web-grid {
@@ -486,6 +476,35 @@ ul {
   cursor: pointer;
 }
 
+/* Large screens: the short sections take a full screen each */
+
+@media (min-width: 801px) {
+  html {
+    scroll-padding-top: 0;
+  }
+
+  #games {
+    padding-bottom: 80px;
+  }
+
+  .section-screen {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 100svh;
+    padding: 96px 0 48px;
+  }
+
+  /* Leaves room for the footer, so the last section ends with the page */
+  #contact {
+    min-height: calc(100svh - 90px);
+  }
+
+  .footer {
+    margin-top: 0;
+  }
+}
+
 /* Small screens */
 
 @media (max-width: 800px) {
@@ -513,7 +532,7 @@ ul {
   }
 
   .game + .game {
-    margin-top: 80px;
+    padding-top: 80px;
   }
 
   .game-info,
@@ -523,17 +542,12 @@ ul {
     gap: 32px;
   }
 
-  .art-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
   .gallery {
     gap: 8px;
   }
 }
 
 @media (max-width: 500px) {
-  .art-grid,
   .form {
     grid-template-columns: 1fr;
   }

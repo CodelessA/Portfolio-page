@@ -2,7 +2,7 @@ import { about } from '../data/content'
 
 export default function About() {
   return (
-    <section id="about" className="section">
+    <section id="about" className="section section-screen" data-stop>
       <div className="container split">
         <h2>About</h2>
         <div>

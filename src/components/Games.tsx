@@ -35,11 +35,11 @@ function Gallery({ game, onOpen }: { game: Game; onOpen: (shot: Shot) => void })
 
 export default function Games({ onOpen }: { onOpen: (shot: Shot) => void }) {
   return (
-    <section id="games" className="section">
+    <section id="games" className="section" data-stop>
       <div className="container">
         <h2>Games</h2>
-        {games.map((game) => (
-          <article key={game.title} className="game">
+        {games.map((game, index) => (
+          <article key={game.title} className="game" data-stop={index > 0 || undefined}>
             <div className="frame frame-wide">
               <Media image={game.image} video={game.video} alt={`${game.title} gameplay`} controls />
             </div>

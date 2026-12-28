@@ -38,7 +38,7 @@ export const profile = {
   role: 'Game developer',
   headline: 'Building game worlds in Unity.',
   intro:
-    'Placeholder: one or two sentences about the games you make and what you care about when making them.',
+    'In my games I aim for a good atmosphere or enjoyable gameplay, ideally both at once. My ambition is to make a game that tells one story really well.',
   email: 'console.writelineaug@gmail.com',
   location: 'Bolesławiec, Poland',
   formAction: 'https://formspree.io/f/mpwyrjoq',
@@ -55,15 +55,15 @@ export const hero: { image: string; video?: string } = {
 
 export const games: Game[] = [
   {
-    title: 'Project Slugger',
+    title: 'Slugger Arena Shooter',
     status: 'In development',
     genre: 'Low-poly arena FPS',
     tagline:
       'A fast, goofy arena shooter where every map is its own little world, with its own enemies and its own boss.',
     description:
-      "Fight combat pigeons in a backyard, toy soldiers on a bedroom floor and trench rats in No Man's Land. Project Slugger is a fast first-person arena shooter with hand-themed maps, wave-based fights and bosses that have no business being this angry. Earn cash, buy bigger guns, build your character and go again.",
+      "Fight combat pigeons in a backyard, toy soldiers on a bedroom floor and trench rats in No Man's Land. Slugger Arena Shooter is a fast first-person arena shooter with hand-themed maps, wave-based fights and bosses that have no business being this angry. Earn cash, buy bigger guns, build your character and go again.",
     about:
-      'Project Slugger is a low-poly arena FPS made in Unity 6 (URP). It features themed arenas, each with its own enemies and boss fight, a weapon shop, a perk tree and permanent bonuses for beating arenas.',
+      'Slugger Arena Shooter is a low-poly arena FPS made in Unity 6 (URP). It features themed arenas, each with its own enemies and boss fight, a weapon shop, a perk tree and permanent bonuses for beating arenas.',
     details: [
       { label: 'Engine', value: 'Unity 6 (URP)' },
       { label: 'Genre', value: 'Arena FPS' },
@@ -147,26 +147,19 @@ export const games: Game[] = [
   },
 ]
 
-export const conceptArt: Shot[] = [
-  { src: '/media/art-vortex.webp', alt: 'Concept sheet: HR-Boss Vortex' },
-  { src: '/media/art-wolf.webp', alt: 'Concept sheet: mechanical wolf' },
-  { src: '/media/art-tracked.webp', alt: 'Concept sheet: tracked robot' },
-  { src: '/media/art-heavy.webp', alt: 'Concept sheet: humanoid heavy robot' },
-  { src: '/media/art-tank.webp', alt: 'Concept sheet: main battle tank' },
-  { src: '/media/art-terminal.webp', alt: 'Concept sheet: retro terminal' },
-]
-
 export const webProjects = [
   {
-    title: 'Professional Calculator',
-    description: 'Calculator built with HTML, CSS and JavaScript.',
+    title: 'Simple Calculator',
+    description:
+      'A calculator I first wrote entirely on my own and later polished with AI. The idea: make even harder calculations easy.',
     image: 'https://github.com/CodelessA/CSS-HTML.JS/blob/main/ProfessionalCalc.png?raw=true',
     demo: 'https://codelessa.github.io/CSS-HTML.JS/',
     code: 'https://github.com/CodelessA/CSS-HTML.JS',
   },
   {
     title: 'Retro Snake Game',
-    description: 'My take on the classic Snake, built with HTML, CSS and JavaScript.',
+    description:
+      'My take on the classic Snake, based on a freeCodeCamp tutorial. freeCodeCamp is where I learned web development.',
     image: 'https://github.com/CodelessA/Snake-game/blob/main/SnakePng.png?raw=true',
     demo: 'https://codelessa.github.io/Snake-game/',
     code: 'https://github.com/CodelessA/Snake-game',
@@ -175,8 +168,8 @@ export const webProjects = [
 
 export const about = {
   paragraphs: [
-    'Placeholder: who you are, how you got into making games and what you are working on now.',
-    'Placeholder: how you work, for example how you use AI tools, and what you do outside of gamedev.',
+    'I studied finance and accounting. I got interested in Unity and game development at 16, and learned C# and the Unity editor to pursue it. I also taught myself web development as a hobby. Right now I am working on a game called Slugger Arena Shooter.',
+    'For my current game I use Unity and Blender in an agentic AI setup, which speeds up writing code and modelling objects from concepts. I usually create the concept art with AI as well, based on my own descriptions and sketches.',
   ],
-  skills: ['Unity', 'C#', 'Game design', 'Photoshop', 'HTML, CSS, JavaScript'],
+  skills: ['Unity', 'C#', 'Blender', 'Game design', 'Photoshop', 'HTML, CSS, JavaScript'],
 }

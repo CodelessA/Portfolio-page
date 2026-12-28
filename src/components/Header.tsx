@@ -4,7 +4,6 @@ import { profile } from '../data/content'
 
 const items = [
   { label: 'Games', href: '#games' },
-  { label: 'Concept art', href: '#art' },
   { label: 'Web', href: '#web' },
   { label: 'About', href: '#about' },
   { label: 'Contact', href: '#contact' },

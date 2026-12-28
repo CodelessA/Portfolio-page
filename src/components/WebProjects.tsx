@@ -3,7 +3,7 @@ import { webProjects } from '../data/content'
 
 export default function WebProjects() {
   return (
-    <section id="web" className="section">
+    <section id="web" className="section section-screen" data-stop>
       <div className="container">
         <h2>Web projects</h2>
         <div className="web-grid">
