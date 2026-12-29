@@ -146,11 +146,12 @@ export const games: Game[] = [
       { label: 'Art style', value: 'Doomer / lo-fi 3D' },
     ],
     image: '/media/terminal/menu.webp',
-    video: '',
+    video: '/media/terminal/intro.mp4',
     gallery: [
       {
         shots: [
-          terminal('station', 'A snowbound railway station with a locomotive under a street lamp'),
+          terminal('menu', 'Main menu: an old computer on a desk by a window on a snowy night'),
+          terminal('station','A snowbound railway station with a locomotive under a street lamp'),
           terminal('robot', 'A broken robot slumped against a lamp post in the snow'),
         ],
       },
